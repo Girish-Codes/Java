@@ -23,5 +23,6 @@ public class InterSectionHashSet {
         } else {
             System.out.println("Common elements: " + set1);
         }
+        sc.close();
     }
 }
